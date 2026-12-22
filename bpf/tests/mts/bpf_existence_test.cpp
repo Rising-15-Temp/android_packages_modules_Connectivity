@@ -232,7 +232,7 @@ TEST_F(BpfExistenceTest, TestPrograms) {
     if (isAtLeast25Q2) ASSERT_TRUE(isAtLeastKernelVersion(5, 4));
     DO_EXPECT(isAtLeast25Q2, MAINLINE_FOR_25Q2_PLUS);
 
-    if (isAtLeast25Q4) ASSERT_TRUE(isAtLeastKernelVersion(5, 10));
+    if (isAtLeast25Q4) ASSERT_TRUE(isAtLeastKernelVersion(5, 11));
 
     DO_EXPECT(isAtLeast26Q2, MAINLINE_FOR_26Q2_PLUS);
     DO_EXPECT(isAtLeast26Q2 && isAtLeastKernelVersion(6, 1), MAINLINE_FOR_26Q2_6_1_PLUS);
